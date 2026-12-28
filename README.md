@@ -17,8 +17,10 @@ Tech Stack
 
 Project Structure
 
-Show Code
-Download diagram SVG
+├── index.html   # Game board markup and UI containers
+├── styles.css   # Responsive grid styling and button themes
+└── script.js    # Turn logic, win detection, and reset handlers
+
 
 How to Run
 
