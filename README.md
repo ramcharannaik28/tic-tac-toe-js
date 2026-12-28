@@ -2,6 +2,10 @@ Tic-Tac-Toe Web Game
 
 A classic, responsive two-player Tic-Tac-Toe game built using vanilla HTML, CSS, and JavaScript.
 
+Live Demo
+
+Play the game directly in your browser: github.io
+
 Features
 
 • Two-Player Gameplay: Alternating turns between Player O and Player X.
@@ -22,8 +26,8 @@ Project Structure
 └── script.js    # Turn logic, win detection, and reset handlers
 
 
-How to Run
+How to Run Locally
 
-1. Clone or download this repository.
+1. Clone or download this repository (https://github.com).
 2. Open index.html in any modern web browser.
 3. Click any square on the 3x3 grid to start playing!
