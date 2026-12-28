@@ -28,6 +28,6 @@ Project Structure
 
 How to Run Locally
 
-1. Clone or download this repository (https://github.comramcharannaik28/tic-tac-toe-js).
+1. Clone or download this repository (https://github.com/ramcharannaik28/tic-tac-toe-js).
 2. Open index.html in any modern web browser.
 3. Click any square on the 3x3 grid to start playing!
