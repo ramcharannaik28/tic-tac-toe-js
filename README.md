@@ -1,33 +1,72 @@
-Tic-Tac-Toe Web Game
+# Tic-Tac-Toe Game
 
-A classic, responsive two-player Tic-Tac-Toe game built using vanilla HTML, CSS, and JavaScript.
+A browser-based Tic-Tac-Toe game built using HTML, CSS and JavaScript. It allows two players to play against each other on the same device.
 
-Live Demo
+I created this project to practise JavaScript programming, DOM manipulation, event handling and basic game logic.
 
-Play the game directly in your browser: https://ramcharannaik28.github.io/tic-tac-toe-js/
+## About the Game
 
-Features
+Tic-Tac-Toe is a two-player game played on a 3 × 3 grid. Players take turns placing their symbols (X and O) in empty cells.
 
-• Two-Player Gameplay: Alternating turns between Player O and Player X.
-• Automatic Win Detection: Evaluates all 8 horizontal, vertical, and diagonal winning combinations after every move.
-• Interactive Controls: Includes both a Reset Game button during play and a New Game button on the winner banner.
-• Responsive Design: Uses viewport-relative units (vmin) and CSS Flexbox so the board scales cleanly on desktop and mobile screens.
+The first player to get three matching symbols in a row, column or diagonal wins. If all cells are filled without a winner, the game ends in a draw.
 
-Tech Stack
+## Features
 
-• HTML5: Semantic structure for the game grid, controls, and winner announcement banner.
-• CSS3: Flexbox layout, custom color palette, and state toggling (.hide) for clean UI transitions.
-• JavaScript (ES6+): DOM manipulation, querySelectorAll event listeners, and array-based win-pattern validation.
+- Two-player gameplay.
+- Interactive 3 × 3 game board.
+- Automatic winner detection.
+- Draw detection.
+- Winning pattern identification.
+- Option to restart and play again.
+- Responsive layout for different screen sizes.
 
-Project Structure
+## Technologies Used
 
-├── index.html   # Game board markup and UI containers
-├── styles.css   # Responsive grid styling and button themes
-└── script.js    # Turn logic, win detection, and reset handlers
+- **HTML5** – Game structure.
+- **CSS3** – Styling and responsive layout.
+- **JavaScript** – Game logic and player interactions.
 
+## Project Structure
 
-How to Run Locally
+```text
+tic-tac-toe-js/
+│
+├── index.html
+├── style.css
+└── script.js
+```
 
-1. Clone or download this repository (https://github.com/ramcharannaik28/tic-tac-toe-js).
-2. Open index.html in any modern web browser.
-3. Click any square on the 3x3 grid to start playing!
+## How to Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/ramcharannaik28/tic-tac-toe-js.git
+```
+
+2. Open the downloaded project folder.
+3. Open `index.html` in your browser.
+4. Start playing!
+
+## Live Demo
+
+[Play Tic-Tac-Toe](https://ramcharannaik28.github.io/tic-tac-toe-js/)
+
+## What I Learned
+
+While building this project, I practised:
+
+- Working with JavaScript arrays.
+- Handling click events.
+- Updating HTML elements dynamically.
+- Implementing winning conditions using predefined patterns.
+- Organising a small frontend project.
+
+## Author
+
+**N. Ram Charan Naik**
+
+B.Tech Computer Science and Engineering  
+NIT Andhra Pradesh
+
+[GitHub](https://github.com/ramcharannaik28) · [LinkedIn](https://www.linkedin.com/in/nenavath-ram-charan-naik-4b0745453)
